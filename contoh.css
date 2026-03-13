@@ -1,0 +1,227 @@
+/* fonts : */
+@font-face {
+    font-family: "poppinsbold";
+    src: url("Poppins-Bold.ttf");}
+@font-face {
+    font-family: "poppinsreg";
+    src: url("Poppins-Regular.ttf");
+}
+@font-face {
+    font-family: "mont";
+    src: url(Mont-HeavyDEMO.otf);
+}
+@font-face {
+    font-family: "berthold";
+    src: url(Block\ Berthold\ Regular.ttf);
+}
+@font-face {
+    font-family: "butterpop";
+    src: url(Butterpop.ttf);
+}
+/* code home*/
+#background {
+    height:100vh;
+    width: 100%;
+    background-image: url(bgsosmed.jpg);
+    background-size: cover;
+    background-position: center center;
+    position:fixed;
+    z-index:-1;
+
+}
+body{
+    margin: 0px;
+    padding: 0px;
+    font-family: "poppinsreg";
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.headerimg {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    max-width: 100%;
+}
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto 1fr auto;
+    gap: 10px;
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+    min-height: 100vh;
+    grid-template-areas: "header header"
+                         "content content"
+                         "footer footer";
+    box-sizing: border-box;
+}
+#header { 
+    grid-area: header;
+    width: 100%;
+}
+#content { 
+    grid-area: content;
+}
+#sidebar { 
+    grid-area: sidebar;
+}
+#footer { 
+    grid-area: footer;
+}
+
+/* navigation bar */
+.topnav a {
+    text-decoration: none;
+    font-family:"mont";
+    color: #ffffff;
+    font-weight: 500;
+    overflow: visible;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color:  #75a3e8;  
+    width: 100%;
+    display: flex;               
+    justify-content: center;
+    flex-wrap: wrap;   
+    border-bottom: 4px solid #3054b0; 
+    border-top: 4px solid #3054b0;
+}
+
+li:last-child {
+    border-right: none;
+}
+li {
+    float: left;
+    border-right: 4px solid #3054b0;
+    position: relative;
+}
+li a {
+    display: block;
+    padding: 18px 20px;
+    text-decoration: none;
+    color: white;
+    font-family: "poppinsbold";
+}
+
+li a:hover {
+    background-color: #407ae4;
+} 
+
+li.dropdown{
+    display:inline-block;
+    position: relative;
+}
+
+.dropdown-content{
+    display: none;
+    position: absolute;
+    background-color:#9da0f4;
+    min-width: 160px;
+    z-index: 1;
+    box-shadow: 0px 8px 16px 0px grey;
+}
+.dropdown-content a{
+    color: rgb(255, 255, 255);
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+}
+.dropdown-content a:hover{
+    background-color:  #628deb;;
+    box-shadow: 5px ;
+}
+.dropdown:hover .dropdown-content{
+    display: block;
+}
+
+/* content */
+div.content-wrapper{
+    max-width:800px;
+    width: 100%;
+    padding: 50px;
+    height: auto;
+    margin: 20px auto; 
+    display: block;
+    background-color: rgba(222, 224, 255, 0.598);
+    overflow: hidden;
+    justify-content: center;
+    text-align: center;
+    border-radius: 20px;
+    filter: box-shadow(8px 8px 13px #979191);
+}
+
+img.contohhead{
+    width: 100%;
+    height: auto;
+    max-width: 600px;
+    margin: 0 auto 20px ;
+    display: block;
+    transform: scale(1.30);
+}
+
+.carousel{
+   margin-top: 50px;
+   margin-bottom: 100px;
+   width: 90%;
+   display: flex;
+   overflow-x: auto;
+}
+.carousel::-webkit-scrollbar{
+    display: none;
+}
+
+.group{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    animation: spin 5s infinite linear;
+    padding-right: 1em;
+}
+.card{
+    flex: 0 0 5em;
+    height: 5em;
+    padding: 1em;
+    background: #f9fafa3a;
+    border-radius: 40%;
+    text-align: center;
+    align-content: center;
+}
+
+@keyframes spin{
+    from{translate:0;}
+    to {translate:-100%;}
+}
+
+img.carousel-img{
+    max-width: 100%;
+    max-height:100%;
+}
+p.content{
+    color: #1574d9;
+    font-family: "poppinsreg";
+    font-weight: bold;
+    text-align: left;
+}
+
+div.penjelasancontoh{
+    background-color: rgb(232, 242, 252);
+    border-radius: 15px;
+    filter: drop-shadow(5px 5px 8px #979191);
+    padding: 15px;
+    margin-bottom: 10px;
+}
+div.penjelasancontoh:hover{
+    background-color: #ffffff;
+    box-shadow: 0 0 15px #6c6e735c;
+    transform: translateY(-20px);
+    transition: all 0.3s ease-in-out;
+}
